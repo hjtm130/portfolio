@@ -136,6 +136,33 @@ export const engineeringProjects: Project[] = [
     ],
   },
   {
+    title: "GlowTree",
+    category: "Game",
+    year: 2023,
+    description:
+      "クリスマスをテーマとして、イルミネーションの光を集めてツリーを飾るUnity ARアプリを開発（UI・UX設計実装を担当）",
+    tech: [
+      "Unity",
+      "C#",
+    ],
+    images: [
+      "/images/projects/glowtree1.png",
+      "/images/projects/glowtree2.png",
+      "/images/projects/glowtree3.png",
+      "/images/projects/glowtree4.png",
+    ],
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/IzumiLab/HackU2023_Christmas",
+      },
+      {
+        label: "Project Documentation",
+        url: "https://www.canva.com/design/DAF2qbyGolo/vhDVJ36_f47Jvj08XUeOjg/view",
+      }
+    ]
+  },
+  {
     title: "Game Project",
     category: "Game",
     year: 2023,
