@@ -2,6 +2,30 @@ import type { Award, Project } from "./types"
 
 export const engineeringAwards: Award[] = [
   {
+    year: 2026,
+    title: "JPHacks2026 AwardDay",
+    award: "大塚商会賞",
+    description: "音声メッセージを通じて離れて暮らす人々のつながりを支援するプロダクト「okaelink」のフロントエンド開発、一部プレゼンを担当",
+    links:[
+        {
+            label: "Official Website",
+            url: "https://github.com/jphacks/sd_2605/",
+        },
+    ]
+  },
+  {
+    year: 2026,
+    title: "JPHacks2026 HackDay in Sendai",
+    award: "富士フィルム株式会社賞、ロート株式会社賞",
+    description: "音声メッセージを通じて離れて暮らす人々のつながりを支援するプロダクト「okaelink」のフロントエンド開発を担当",
+    links:[
+        {
+            label: "Official Website",
+            url: "https://github.com/jphacks/sd_2605/",
+        },
+    ]
+  },
+  {
     year: 2025,
     title: "JunctionX Oulu",
     award: "VIEW Challenge 第3位",
