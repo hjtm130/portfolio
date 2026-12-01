@@ -2,6 +2,19 @@ import type { Presentation } from "./types"
 
 export const presentations: Presentation[] = [
   {
+    year: 2026,
+    title: "人工免疫システムを用いたニューラルネットワーク内部状態の異常検知手法",
+    venue: "第34回 マルチメディア通信と分散処理ワークショップ (DPSWS 2026)",
+    type: "Oral Presentation",
+    description: "奨励賞、優秀プレゼンテーション賞を受賞",
+    links:[
+        {
+            label: "Official Website",
+            url: "https://www.dpsws.org/2026/?Award",
+        },
+    ]
+  },
+  {
     year: 2025,
     title: "機械学習を用いたフィッシング詐欺サイト検知手法の設計",
     venue: "第87回情報処理学会全国大会",
